@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>RecSphere · Discover</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="logo.svg" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="logo" href="#discover"
+          ><img src="logo.svg" width="38" height="38" alt="" />RecSphere</a
+        >
+        <nav>
+          <a href="#discover">Discover</a
+          ><a href="#saved">Saved <span id="count"></span></a
+          ><a href="#lab">Model lab</a>
+        </nav>
+        <label class="search"
+          ><span data-icon="search"></span
+          ><input
+            type="search"
+            placeholder="Search products"
+            aria-label="Search products"
+            maxlength="90"
+        /></label>
+        <button class="bag round" aria-label="Shopping bag" data-act="bag">
+          <span data-icon="shopping-bag"></span><b></b>
+        </button>
+        <button
+          class="avatar round"
+          data-act="prefs"
+          aria-label="Your preferences"
+        >
+          <span data-icon="user-round"></span>
+        </button>
+      </div>
+    </header>
+    <main class="wrap"></main>
+    <footer class="wrap">
+      RecSphere · Demo store with simulated shopping histories. No purchases or
+      payments.<a href="#lab">Explore the ML benchmark ↗</a>
+    </footer>
+    <dialog></dialog>
+    <div id="toast" role="status"></div>
+    <script src="data.js"></script>
+    <script src="icons.js"></script>
+    <script src="rank.js"></script>
+    <script src="experiment.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
